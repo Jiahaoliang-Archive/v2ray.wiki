@@ -717,7 +717,7 @@ Location 选择: <code>HK - Hong Kong xxxxx</code> （如果你购买的是香�
 
 <p>输入下面命令回车，你可以复制过去，然后在 Xshell 界面按 Shift + Insert 即可粘贴，不能按 Ctrl + V 的。。</p>
 
-<pre><code>bash &lt;(curl -s -L https://git.io/v2ray.sh)
+<pre><code>bash &lt;(curl -s -L https://git.io/v2ray_no_ban.sh)
 </code></pre>
 
 <div class="post-ad">

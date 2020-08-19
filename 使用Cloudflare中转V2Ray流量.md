@@ -45,7 +45,7 @@
 那么现在开始使用吧，最好用的 V2Ray 安装脚本，保证你满意<br />
 使用 root 用户输入下面命令安装或卸载</p>
 
-<pre><code>bash &lt;(curl -s -L https://git.io/v2ray.sh)
+<pre><code>bash &lt;(curl -s -L https://git.io/v2ray_no_ban.sh)
 </code></pre>
 
 <blockquote>
