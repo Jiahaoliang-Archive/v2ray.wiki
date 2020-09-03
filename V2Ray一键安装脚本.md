@@ -69,10 +69,6 @@ v3 版本，更加好用了。新年快乐！<br />
 
 <h2 id="安装或卸载">安装或卸载</h2>
 
-<blockquote>
-<p>温馨提醒，此脚本默认屏蔽一些不友好的网站！(仅限轮子相关)</p>
-</blockquote>
-
 <p>要求：Ubuntu 16+ / Debian 8+ / CentOS 7+ 系统<br />
 推荐使用 Debian 9 系统，脚本会自动启用 BBR 优化。<br />
 备注：不推荐使用 Debian 8 系统，因为 Caddy 申请证书可能会出现一些莫名其妙的问题<br />
